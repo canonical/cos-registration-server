@@ -13,6 +13,6 @@
     "vanilla-framework": "^4.11.0"
   },
   "devDependencies": {
-    "sass": "^1.97.2"
+    "sass": "^2.0.0"
   }
 }
